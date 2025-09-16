@@ -1,0 +1,14 @@
+name: ml-dl-uhh
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - scikit-learn
+  - pytorch
+  - torchvision
+  - jupyterlab
