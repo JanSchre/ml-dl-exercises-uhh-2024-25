@@ -25,3 +25,30 @@ at the University of Hamburg (DESY Campus).
    ```bash
    git clone https://github.com/<your-username>/ml-dl-exercises-uhh-2024-25.git
    cd ml-dl-exercises-uhh-2024-25
+2. Create environment (recommended):
+   conda env create -f environment.yml
+   conda activate ml-dl-uhh
+3. Start JupyterLab:
+   jupyter lab
+
+⚙️ Dependencies
+
+Python >= 3.9
+
+numpy, scipy, matplotlib, pandas
+
+scikit-learn
+
+pytorch, torchvision
+
+jupyterlab
+
+(see requirements.txt or environment.yml for full list)
+
+📜 License
+
+MIT License – feel free to use and adapt.
+
+
+
+
